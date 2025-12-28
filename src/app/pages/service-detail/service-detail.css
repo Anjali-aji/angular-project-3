@@ -1,0 +1,47 @@
+.service-detail-section {
+  padding: 80px 20px;
+  background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+              url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+.detail-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.detail-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.detail-content {
+  padding: 40px;
+}
+
+.detail-content h1 {
+  color: #00e5ff;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.detail-content .lead {
+  color: #ffd54f;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.detail-content .details {
+  color: #f1f1f1;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}

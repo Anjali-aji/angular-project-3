@@ -1,0 +1,89 @@
+.home-section {
+  padding: 120px 20px;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+              url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content h1 {
+  color: #00e5ff;
+  font-weight: 700;
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-content .lead {
+  color: #ffd54f;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  color: #f1f1f1;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #00e5ff;
+  color: #000;
+  border: 2px solid #00e5ff;
+}
+
+.btn-primary:hover {
+  background: transparent;
+  color: #00e5ff;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+.btn-outline:hover {
+  background: #ffffff;
+  color: #000;
+}
+
+.location-section {
+  padding: 40px 20px;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.location-btn {
+  background: linear-gradient(45deg, #00e5ff, #ffd54f);
+  color: #000;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 229, 255, 0.3);
+}
+
+.location-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 229, 255, 0.5);
+}

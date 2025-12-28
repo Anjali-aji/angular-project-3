@@ -1,0 +1,45 @@
+.section {
+  background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+              url('https://images.unsplash.com/photo-1451187580459-43490279c0fa');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+
+h1 {
+  color: #00e5ff;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.carousel-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card-title {
+  color: #0a1d37;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.card-text {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 229, 255, 0.8);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}

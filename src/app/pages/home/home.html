@@ -1,0 +1,27 @@
+<div class="home-section">
+  <div class="container">
+    <div class="hero-content text-center">
+      <h1>Welcome to NEST Digital</h1>
+      <p class="lead">Innovating the Future of Technology</p>
+      <p>Your premier destination for cutting-edge digital solutions and tech innovation</p>
+      <div class="cta-buttons">
+        <a routerLink="/services" class="btn btn-primary">Our Services</a>
+        <a routerLink="/contact" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<app-carousel 
+  [title]="'Our Services'"
+  [subtitle]="'Comprehensive solutions for your digital transformation'"
+  [items]="servicesData">
+</app-carousel>
+
+<div class="location-section">
+  <div class="container text-center">
+    <button class="location-btn" (click)="openLocation()">
+      📍 Visit Our Location
+    </button>
+  </div>
+</div>

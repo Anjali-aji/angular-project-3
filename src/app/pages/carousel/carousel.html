@@ -1,0 +1,42 @@
+
+<section class="nest-carousel py-5">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="section-title">{{ title }}</h2>
+      <p class="section-subtitle">{{ subtitle }}</p>
+    </div>
+
+    <div [id]="carouselId" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+      <div class="carousel-inner">
+
+        <div
+          class="carousel-item"
+          *ngFor="let slide of getSlides(); let i = index"
+          [class.active]="i === 0"
+        >
+          <div class="row g-4">
+            <div class="col-md-4" *ngFor="let item of slide">
+              <div class="nest-card" (click)="navigate(item.slug)">
+                <h5>{{ item.title }}</h5>
+                <p>{{ item.description }}</p>
+                <span class="read-more">Learn More →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" [attr.data-bs-target]="'#' + carouselId" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button class="carousel-control-next" type="button" [attr.data-bs-target]="'#' + carouselId" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+
+    </div>
+  </div>
+</section>
